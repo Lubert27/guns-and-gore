@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://kifgpajb8tva"]
+
+[ext_resource type="Texture2D" uid="uid://diyfmfbbgpi5j" path="res://Sprites/95af7aea-332d-4ddc-accc-6a18965be9a7.jpg" id="1_ie00b"]
+[ext_resource type="PackedScene" uid="uid://crhlv75v2vl74" path="res://Scenes/player.tscn" id="2_glc8m"]
+
+[node name="Node2D" type="Node2D" unique_id=363941936]
+
+[node name="95Af7Aea332d4DdcAccc6a18965Be9a7" type="Sprite2D" parent="." unique_id=307186630]
+position = Vector2(-3, -11)
+texture = ExtResource("1_ie00b")
+
+[node name="Player" parent="." unique_id=1299921851 instance=ExtResource("2_glc8m")]
+position = Vector2(-331, 12)
